@@ -1,0 +1,38 @@
+{
+  "name": "dagre-ts",
+  "version": "0.0.1",
+  "description": "A TypeScript implementation of the dagre directed graph layout algorithm",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "yarn tsc",
+    "test": "yarn tsc --noEmit && node --test dist/index.js",
+    "dev": "yarn tsc --watch",
+    "lint": "yarn tsc --noEmit",
+    "publish": "yarn build && yarn publish"
+  },
+  "keywords": [
+    "graph",
+    "layout",
+    "dagre",
+    "typescript"
+  ],
+  "author": "Libnare",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/libnare/dagre-ts.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
